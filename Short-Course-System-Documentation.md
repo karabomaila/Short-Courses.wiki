@@ -23,15 +23,15 @@ After we got requirements from the customer, we started to work  on the design o
 The development method we chose to use is scrum. It allows us to interact as a team and also to communicate with the customer. The client can share experiences with the team.  This approach reduces the risk of losing time and money, and increases the team’s ability to solve complex problems. The software that we use is Taiga, it helped us to do the backlog and the sprints.
 
 ## 5. User Journey
-Registering profile
-Create a course
-Search for course
-Enroll in a course
-See the course enrolled in
-Learn
-Rate a course
-Report a course
-We used Miro to outline the user's journey. The link to the website is https://miro.com/app/board/uXjVO_I23Bo=/?share_link_id=934596909176.
+- Registering profile
+- Create a course
+- Search for course
+- Enroll in a course
+- See the course enrolled in
+- Learn
+- Rate a course
+- Report a course
+![](https://github.com/karabomaila/Short-Courses/blob/234323f583471bc6ba01b67a844a7a0e93ea2f33/images/App%20Wireframe.jpg)
 
 ## 6. Technologies
 Frontend technology stack
@@ -60,10 +60,10 @@ Backend technology stack
 Continuous integration and delivery are performed through GitHub. It helps the team to collaborate and develop the software.  The link to the repository https://github.com/WitsSDTeam/ShortCourses.git. 
 
 ## 8. Features
-Create course
-Enroll in a course
-Read a slide
-View courses
+- Create course
+- Enroll in a course
+- Read a slide and watch a video
+- View courses
 
 
 
