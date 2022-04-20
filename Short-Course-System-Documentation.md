@@ -26,7 +26,7 @@ The development method we chose to use is scrum. It allows us to interact as a t
 Registering profile
 Create a course
 Search for course
-Enrol in a course
+Enroll in a course
 See the course enrolled in
 Learn
 Rate a course
@@ -35,33 +35,36 @@ We used Miro to outline the user's journey. The link to the website is https://m
 
 ## 6. Technologies
 Frontend technology stack
-React JS
-CSS
-Javascript
-HTML
+- React JS
+- CSS
+- JavaScript
+- HTML
 
 Backend technology stack
-Node JS
+- Node JS
+ <img src="https://github.com/karabomaila/Short-Courses/blob/2d72c8065e5eccf0a459adae53dbb3d3fa7beb8b/images/nodejs.png" width="100" height="100">
 
-Firebase
+- Firebase
+ <img src="https://github.com/karabomaila/Short-Courses/blob/234323f583471bc6ba01b67a844a7a0e93ea2f33/images/firebase.png" width="100" height="100">
 
-Express JS
+- Express JS
+ <img src="https://github.com/karabomaila/Short-Courses/blob/234323f583471bc6ba01b67a844a7a0e93ea2f33/images/expressjs.png" width="100" height="100">
 
-Mysql
+- MySQL
+ <img src="https://github.com/karabomaila/Short-Courses/blob/234323f583471bc6ba01b67a844a7a0e93ea2f33/images/mysql.jpg" width="100" height="100">
 
-Hiroku
+- Heroku
+ <img src="https://github.com/karabomaila/Short-Courses/blob/2d72c8065e5eccf0a459adae53dbb3d3fa7beb8b/images/heroku.png" width="100" height="100">
 
 ## 7. Setting up continuous integration
 Continuous integration and delivery are performed through GitHub. It helps the team to collaborate and develop the software.  The link to the repository https://github.com/WitsSDTeam/ShortCourses.git. 
 
 ## 8. Features
 Create course
-Enrol in a course
+Enroll in a course
 Read a slide
 View courses
 
-
-![This is an image](https://myoctocat.com/assets/images/base-octocat.svg)
 
 
 
