@@ -11,10 +11,11 @@
 - Ghost
 
 ## 1. Project Overview
-It’s become apparent that social engagement is integral when it comes to learning. And often, students have skills that they’re capable of sharing but there’s no internal platform to facilitate this learning engagement. This project aims to develop a system where any member of Wits (including students) may act as content creators and share information in a course structure, while adhering to the “Deep and Meaningful Learning” philosophies. And members of Wits and students will  be able to enrol in the short courses application to learn. The documentation will explain the detailed design of the system.
+It’s become apparent that social engagement is integral when it comes to learning. And often, students have skills that they’re capable of sharing but there’s no internal platform to facilitate this learning engagement. This project aims to develop a system where any member of Wits (including students) may act as content creators and share information in a course structure, while adhering to the “Deep and Meaningful Learning” philosophies. And members of Wits and students will  be able to enroll in the short courses application to learn. The documentation will explain the detailed design of the system.
 
 ## 2. Architecture
-At the start of the development we chose to go with REST architecture. The website requirements were 100% defined. The link to the architecture design is https://www.edrawmax.com/online/share.html?code=c3753a22b80511eca1fa0a54be41f961.  
+At the start of the development we chose to go with REST architecture. The website requirements were 100% defined. 
+    <img src="https://github.com/karabomaila/Short-Courses/blob/342f749e29d5ec06898c695b782cf3195b9c0077/images/My%20project.png" width="500" height="500">
 
 ## 3. Prototyping and Design
 After we got requirements from the customer, we started to work  on the design of the software. We did the design using Figma. The link to the design is https://www.figma.com/file/uQ73WnnLPK1UilDOL0qjyx/DFMPC---Sprint1-Design?node-id=5%3A40.
@@ -36,9 +37,16 @@ The development method we chose to use is scrum. It allows us to interact as a t
 ## 6. Technologies
 Frontend technology stack
 - React JS
+ <img src="https://github.com/karabomaila/Short-Courses/blob/342f749e29d5ec06898c695b782cf3195b9c0077/images/reactjs.png" width="100" height="100">
+
 - CSS
+ <img src="https://github.com/karabomaila/Short-Courses/blob/342f749e29d5ec06898c695b782cf3195b9c0077/images/css.png" width="100" height="100">
+
 - JavaScript
+ <img src="https://github.com/karabomaila/Short-Courses/blob/342f749e29d5ec06898c695b782cf3195b9c0077/images/javascript.png" width="100" height="100">
+
 - HTML
+ <img src="https://github.com/karabomaila/Short-Courses/blob/342f749e29d5ec06898c695b782cf3195b9c0077/images/html.jpg" width="100" height="100">
 
 Backend technology stack
 - Node JS
