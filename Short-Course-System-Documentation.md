@@ -15,15 +15,20 @@ It’s become apparent that social engagement is integral when it comes to learn
 
 ## 2. Architecture
 At the start of the development we chose to go with REST architecture. The website requirements were 100% defined. 
-    <img src="https://github.com/karabomaila/Short-Courses/blob/342f749e29d5ec06898c695b782cf3195b9c0077/images/My%20project.png" width="500" height="500">
+    <img src="https://github.com/karabomaila/Short-Courses/blob/48f4ce6f50f44e78b456c876e653f8deb386066a/Docs/profile.jpg" width="500" height="500">
 
 ## 3. Prototyping and Design
 After we got requirements from the customer, we started to work  on the design of the software. We did the design using Figma. The link to the design is https://www.figma.com/file/uQ73WnnLPK1UilDOL0qjyx/DFMPC---Sprint1-Design?node-id=5%3A40.
 
-<embed src="https://github.com/karabomaila/Short-Courses/blob/0129abf7e69331a7eb07d11c174a98e614f4d538/DFMPC%20-%20Sprint1%20Design.pdf" type="application/pdf">
+<img src="https://github.com/karabomaila/Short-Courses/blob/48f4ce6f50f44e78b456c876e653f8deb386066a/Docs/profile.jpg">
+<img src="https://github.com/karabomaila/Short-Courses/blob/48f4ce6f50f44e78b456c876e653f8deb386066a/Docs/studio.jpg">
+<img src="https://github.com/karabomaila/Short-Courses/blob/48f4ce6f50f44e78b456c876e653f8deb386066a/Docs/slide.png">
+
 
 ## 4. Development Method
 The development method we chose to use is scrum. It allows us to interact as a team and also to communicate with the customer. The client can share experiences with the team.  This approach reduces the risk of losing time and money, and increases the team’s ability to solve complex problems. The software that we use is Taiga, it helped us to do the backlog and the sprints.
+
+<img src="https://github.com/karabomaila/Short-Courses/blob/adad447069ab3be1231ffb5f79326026e8dc9f67/Docs/scrum.png">
 
 ## 5. User Journey
 - Registering profile
