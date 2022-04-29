@@ -20,6 +20,7 @@ At the start of the development we chose to go with REST architecture. The websi
 ## 3. Prototyping and Design
 After we got requirements from the customer, we started to work  on the design of the software. We did the design using Figma. The link to the design is https://www.figma.com/file/uQ73WnnLPK1UilDOL0qjyx/DFMPC---Sprint1-Design?node-id=5%3A40.
 
+<embed src="https://github.com/karabomaila/Short-Courses/blob/0129abf7e69331a7eb07d11c174a98e614f4d538/DFMPC%20-%20Sprint1%20Design.pdf" type="application/pdf">
 
 ## 4. Development Method
 The development method we chose to use is scrum. It allows us to interact as a team and also to communicate with the customer. The client can share experiences with the team.  This approach reduces the risk of losing time and money, and increases the team’s ability to solve complex problems. The software that we use is Taiga, it helped us to do the backlog and the sprints.
