@@ -15,7 +15,7 @@ It’s become apparent that social engagement is integral when it comes to learn
 
 ## 2. Architecture
 At the start of the development we chose to go with REST architecture. The website requirements were 100% defined. 
-    <img src="https://github.com/karabomaila/Short-Courses/blob/48f4ce6f50f44e78b456c876e653f8deb386066a/Docs/profile.jpg" width="500" height="500">
+    <img src="https://github.com/karabomaila/Short-Courses/blob/48f4ce6f5b0f44e78b456c876e653f8deb386066a/Docs/profile.jpg" width="500" height="500">
 
 ## 3. Prototyping and Design
 After we got requirements from the customer, we started to work  on the design of the software. We did the design using Figma. The link to the design is https://www.figma.com/file/uQ73WnnLPK1UilDOL0qjyx/DFMPC---Sprint1-Design?node-id=5%3A40.
